@@ -1,0 +1,119 @@
+/* ---------- GLOBAL APP BACKGROUND ---------- */
+
+body {
+  background: linear-gradient(135deg, #f3f4f7 0%, #dfe7fd 100%);
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ---------- CENTER CARD UI ---------- */
+
+.app-card {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- BUTTONS ---------- */
+
+.btn-primary, .btn-success, .btn-warning, .btn-danger {
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* primary button hover */
+.btn-primary:hover {
+  background-color: #0a58ca;
+  transform: scale(1.02);
+}
+
+/* ---------- INPUT FIELDS ---------- */
+
+.form-control {
+  height: 45px;
+  border-radius: 10px;
+}
+
+/* input focus */
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 4px rgba(13, 110, 253, 0.4);
+}
+
+/* ---------- NAVBAR ---------- */
+
+.navbar {
+  background: #0d1117 !important;
+  padding: 15px 20px;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar .btn {
+  border-radius: 8px;
+}
+
+/* ---------- TABLE STYLE ---------- */
+
+.table-hover tbody tr:hover {
+  background-color: #f1f4ff;
+}
+
+.table td, .table th {
+  vertical-align: middle;
+}
+
+/* ---------- DASHBOARD CARDS ---------- */
+
+.dashboard-card {
+  border-radius: 12px;
+  padding: 25px;
+  background: white;
+  box-shadow: 0px 8px 18px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ---------- BADGE STYLE ---------- */
+
+.badge {
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* ---------- PAGE TITLES ---------- */
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ---------- BACKGROUND IMAGE SUPPORT ---------- */
+
+.bg-app-image {
+  background-image: url('/bg-pattern.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* ---------- ANIMATIONS ---------- */
+
+.fade-in {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0px); }
+}
